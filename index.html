@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eletrônicos Anderson Souza</title>
+
+  <!-- Fonte Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ícones (Remix Icon) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header" id="topo">
+    <div class="container header__content">
+      <div class="logo">
+        <i class="ri-flashlight-fill"></i>
+        <span>Eletrônicos <strong>Anderson Souza</strong></span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#promocoes">Promoções</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn__menu" id="btnMenu" aria-label="Abrir menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <div class="hero__text">
+        <h1>Os melhores eletrônicos em um só lugar.</h1>
+        <p>
+          Smartphones, notebooks, periféricos e acessórios de qualidade
+          com atendimento especializado e condições que cabem no seu bolso.
+        </p>
+        <div class="hero__buttons">
+          <a href="#promocoes" class="btn btn--primary">
+            Ver promoções
+            <i class="ri-price-tag-3-line"></i>
+          </a>
+          <a href="#contato" class="btn btn--outline">
+            Fale no WhatsApp
+            <i class="ri-whatsapp-line"></i>
+          </a>
+        </div>
+
+        <div class="hero__info">
+          <div>
+            <span>+25</span>
+            <small>Anos de experiência em vendas</small>
+          </div>
+          <div>
+            <span>12x</span>
+            <small>Parcelamento facilitado</small>
+          </div>
+          <div>
+            <span>Garantia</span>
+            <small>Produtos com nota fiscal</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__image">
+        <div class="hero__card hero__card--top">
+          <i class="ri-smartphone-line"></i>
+          <span>Últimos lançamentos</span>
+        </div>
+        <div class="hero__card hero__card--center">
+          <i class="ri-macbook-line"></i>
+          <span>Notebooks para trabalho e games</span>
+        </div>
+        <div class="hero__card hero__card--bottom">
+          <i class="ri-headphone-line"></i>
+          <span>Fones, caixas de som e muito mais</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="section" id="produtos">
+    <div class="container">
+      <div class="section__title">
+        <h2>Categorias de produtos</h2>
+        <p>Escolha a categoria que combina com o que você procura hoje.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card card--category">
+          <div class="card__icon">
+            <i class="ri-smartphone-line"></i>
+          </div>
+          <h3>Smartphones & Tablets</h3>
+          <p>
+            Modelos atuais, ótimo custo-benefício, aparelhos novos e seminovos com garantia.
+          </p>
+          <ul class="card__list">
+            <li><i class="ri-check-line"></i> Android e iOS</li>
+            <li><i class="ri-check-line"></i> Telas grandes</li>
+            <li><i class="ri-check-line"></i> Baterias de longa duração</li>
+          </ul>
+        </article>
+
+        <article class="card card--category">
+          <div class="card__icon">
+            <i class="ri-macbook-line"></i>
+          </div>
+          <h3>Notebooks & PCs</h3>
+          <p>
+            Equipamentos para estudo, escritório, programação e games, prontos para uso.
+          </p>
+          <ul class="card__list">
+            <li><i class="ri-check-line"></i> SSDs rápidos</li>
+            <li><i class="ri-check-line"></i> Modelos para trabalho</li>
+            <li><i class="ri-check-line"></i> Modelos gamer</li>
+          </ul>
+        </article>
+
+        <article class="card card--category">
+          <div class="card__icon">
+            <i class="ri-headphone-line"></i>
+          </div>
+          <h3>Acessórios & Periféricos</h3>
+          <p>
+            Teclados, mouses, fones, caixas de som, cabos, carregadores e muito mais.
+          </p>
+          <ul class="card__list">
+            <li><i class="ri-check-line"></i> Linhas gamer e office</li>
+            <li><i class="ri-check-line"></i> Produtos originais</li>
+            <li><i class="ri-check-line"></i> Garantia de procedência</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOÇÕES / DESTAQUES -->
+  <section class="section section--gray" id="promocoes">
+    <div class="container">
+      <div class="section__title">
+        <h2>Ofertas em destaque</h2>
+        <p>Alguns exemplos de produtos que podem aparecer na vitrine online.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card card--product">
+          <div class="badge badge--new">Novo</div>
+          <h3>Smartphone Galaxy X 128GB</h3>
+          <p class="card__subtitle">Tela 6.5" • 6GB RAM • Câmera tripla</p>
+          <div class="price">
+            <span class="price__now">R$ 1.999,00</span>
+            <span class="price__old">R$ 2.399,00</span>
+          </div>
+          <p class="card__info">em até 12x sem juros.</p>
+          <button class="btn btn--full">
+            Quero saber mais
+            <i class="ri-arrow-right-line"></i>
+          </button>
+        </article>
+
+        <article class="card card--product">
+          <div class="badge badge--promo">Promoção</div>
+          <h3>Notebook UltraBook Pro i5 SSD 512GB</h3>
+          <p class="card__subtitle">Ideal para trabalho, estudo e programação.</p>
+          <div class="price">
+            <span class="price__now">R$ 3.499,00</span>
+            <span class="price__old">R$ 3.999,00</span>
+          </div>
+          <p class="card__info">frete especial para região de atuação.</p>
+          <button class="btn btn--full">
+            Solicitar orçamento
+            <i class="ri-chat-1-line"></i>
+          </button>
+        </article>
+
+        <article class="card card--product">
+          <div class="badge badge--combo">Combo</div>
+          <h3>Kit escritório completo</h3>
+          <p class="card__subtitle">Monitor, teclado, mouse e headset.</p>
+          <div class="price">
+            <span class="price__now">R$ 899,00</span>
+            <span class="price__old">R$ 1.099,00</span>
+          </div>
+          <p class="card__info">perfeito para home office.</p>
+          <button class="btn btn--full">
+            Ver detalhes
+            <i class="ri-eye-line"></i>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS -->
+  <section class="section">
+    <div class="container">
+      <div class="section__title">
+        <h2>Por que comprar com a Eletrônicos Anderson Souza?</h2>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card card--feature">
+          <i class="ri-truck-line card__feature-icon"></i>
+          <h3>Atendimento próximo</h3>
+          <p>
+            Atendimento direto com o Anderson, com suporte via WhatsApp
+            para tirar dúvidas antes e depois da compra.
+          </p>
+        </article>
+
+        <article class="card card--feature">
+          <i class="ri-shield-check-line card__feature-icon"></i>
+          <h3>Garantia e procedência</h3>
+          <p>
+            Produtos com nota fiscal, garantia e cuidado na escolha dos
+            fornecedores.
+          </p>
+        </article>
+
+        <article class="card card--feature">
+          <i class="ri-bank-card-line card__feature-icon"></i>
+          <h3>Facilidade no pagamento</h3>
+          <p>
+            Opções de parcelamento, PIX e condições especiais para
+            clientes fidelizados.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section section--gray" id="sobre">
+    <div class="container about">
+      <div class="about__text">
+        <h2>Sobre a Eletrônicos Anderson Souza</h2>
+        <p>
+          A Eletrônicos Anderson Souza nasce da experiência já consolidada do
+          Anderson com atendimento ao público e vendas, agora focada no mundo
+          da tecnologia.
+        </p>
+        <p>
+          A proposta deste site é ser uma vitrine profissional dos produtos de
+          eletrônicos comercializados, facilitando para que o cliente veja o
+          que está disponível e entre em contato de forma rápida.
+        </p>
+        <p>
+          Aqui você poderá destacar promoções, lançamentos, combos especiais e
+          ainda integrar com o WhatsApp para fechamento de vendas.
+        </p>
+      </div>
+
+      <div class="about__card">
+        <h3>Destaques para o site final</h3>
+        <ul>
+          <li><i class="ri-checkbox-circle-line"></i> Integração com catálogo</li>
+          <li><i class="ri-checkbox-circle-line"></i> Área de promoções sempre atualizada</li>
+          <li><i class="ri-checkbox-circle-line"></i> Possibilidade futura de carrinho/checkout</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section__title">
+        <h2>Entre em contato</h2>
+        <p>
+          Use o formulário abaixo como exemplo de contato ou adapte para
+          direcionar direto para o WhatsApp do Anderson.
+        </p>
+      </div>
+
+      <div class="contact">
+        <form class="contact__form">
+          <div class="form__group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Seu nome completo" />
+          </div>
+
+          <div class="form__group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seuemail@exemplo.com" />
+          </div>
+
+          <div class="form__group">
+            <label for="assunto">Assunto</label>
+            <input type="text" id="assunto" placeholder="Ex: Orçamento de notebook" />
+          </div>
+
+          <div class="form__group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="4" placeholder="Descreva o que você procura"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Enviar mensagem
+            <i class="ri-send-plane-2-line"></i>
+          </button>
+        </form>
+
+        <div class="contact__info">
+          <h3>Dados de contato (exemplo)</h3>
+          <p><i class="ri-phone-line"></i> (19)91694-1740</p>
+          <p><i class="ri-whatsapp-line"></i> (19)91694-1740</p>
+          <p><i class="ri-mail-line"></i> contato@eletronicosandersonsouza.com</p>
+          <p><i class="ri-map-pin-line"></i> Cesário Lange e região / São Paulo</p>
+          <small>
+          
+          </small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <button id="btnTop" class="btn-top" aria-label="Voltar ao topo">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>
+        &copy; <span id="year"></span> Eletrônicos Anderson Souza.
+        Todos os direitos reservados.
+      </p>
+      <p class="footer__dev">
+        Protótipo desenvolvido por HL Solutions 360.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
